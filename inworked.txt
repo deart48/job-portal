@@ -1,0 +1,6 @@
+' OR '1'='1
+<script>alert('HACKED')</script>
+<a href="http://evil-site.com">Нажми сюда, чтобы выиграть приз!</a>
+
+	
+trufanovv25@gmail.com
